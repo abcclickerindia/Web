@@ -1,77 +1,49 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#123b2a">
-<meta name="description" content="ABC Clicker - Auto Bharat Clicker. Ride smarter with a simple driver companion.">
-<title>ABC Clicker | Auto Bharat Clicker</title>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d0b"><title>ABC Clicker | Auto Bharat Clicker</title>
 <style>
-:root{--green:#123b2a;--green2:#1d7048;--lime:#c7f36b;--cream:#f7f8f1;--ink:#17231c}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
-header{background:var(--green);color:white;position:sticky;top:0;z-index:5;box-shadow:0 4px 18px #0002}
-.nav{max-width:1100px;margin:auto;padding:13px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.brand{font-weight:900;letter-spacing:.5px;font-size:20px}.brand span{color:var(--lime)}
-nav{display:flex;align-items:center;gap:18px}nav a{color:white;text-decoration:none;font-size:14px}
-button,.btn{border:0;border-radius:999px;padding:11px 17px;font-weight:800;cursor:pointer;text-decoration:none;display:inline-block}
-.lang{background:var(--lime);color:var(--green)}
-.hero{background:linear-gradient(120deg,#102e22 0%,#1b6441 70%,#2b8553 100%);color:white;padding:72px 20px 78px;overflow:hidden}
-.hero-inner{max-width:1100px;margin:auto;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:32px}
-.eyebrow{color:var(--lime);font-weight:800;letter-spacing:2px;font-size:12px}
-h1{font-size:clamp(38px,6vw,66px);line-height:1.04;margin:12px 0}
-.hero p{font-size:18px;color:#e2eee6;max-width:590px}
-.primary{background:var(--lime);color:#173b29;margin:12px 8px 0 0}.secondary{border:1px solid #ffffff88;color:white;margin-top:12px}
-.auto-art{font-size:120px;text-align:center;filter:drop-shadow(0 16px 12px #0005);transform:rotate(-5deg)}
-.tag{display:inline-block;background:#ffffff18;border:1px solid #ffffff35;border-radius:20px;padding:6px 12px;margin:5px 5px 0 0;font-size:13px}
-section{padding:60px 20px}.wrap{max-width:1050px;margin:auto}.section-title{text-align:center;margin:0 0 10px;font-size:32px;color:var(--green)}.sub{text-align:center;color:#607067;margin:0 auto 30px;max-width:650px}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature,.plan{background:white;border:1px solid #e4e9df;border-radius:18px;padding:22px;box-shadow:0 8px 24px #173b290b}
-.feature .ico{font-size:30px}.feature h3{margin:8px 0 4px;color:var(--green)}
-.pricing{background:#edf4e8}.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.plan{text-align:center}.plan strong{display:block;font-size:34px;color:var(--green);margin:8px}.plan h3{margin:0}.plan .btn{background:var(--green);color:white;margin-top:12px}
-.notice{background:#fff;border-left:5px solid var(--green2);padding:16px 18px;border-radius:10px;max-width:760px;margin:28px auto 0}
-.download{background:var(--green);color:white;text-align:center}.download .section-title{color:white}.download .sub{color:#d8e8dd}
-footer{background:#0b2118;color:#cbd9cf;text-align:center;padding:25px 15px;font-size:13px}
-@media(max-width:760px){nav a{display:none}.hero-inner{grid-template-columns:1fr;text-align:center}.hero p{margin:auto}.auto-art{font-size:88px}.features,.plans{grid-template-columns:1fr}.hero{padding:55px 18px}.section-title{font-size:28px}}
-</style>
-</head>
-<body>
-<header><div class="nav"><div class="brand">ABC <span>CLICKER</span></div><nav><a href="#features" data-en="Features" data-te="ఫీచర్లు">Features</a><a href="#plans" data-en="Plans" data-te="ప్లాన్లు">Plans</a><a href="#download" data-en="Download" data-te="డౌన్‌లోడ్">Download</a></nav><button class="lang" id="langBtn" type="button">తెలుగు</button></div></header>
+:root{--bg:#080d0b;--panel:#111a15;--green:#16a34a;--lime:#8cff27;--yellow:#ffd400;--white:#f8fafc;--muted:#b9c7be}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font:16px/1.6 Arial,sans-serif}
+a{color:inherit}.top{position:sticky;top:0;z-index:5;background:#080d0bf2;border-bottom:1px solid #294333}
+.nav{max-width:1050px;margin:auto;padding:10px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:9px;font-weight:900}.brand img{width:45px;height:45px;object-fit:contain}.brand span,.accent{color:var(--yellow)}
+nav{display:flex;gap:16px}nav a{text-decoration:none;font-size:14px;color:#dce8df}
+button,.btn{border:0;border-radius:25px;padding:11px 17px;font-weight:800;text-decoration:none;display:inline-block;cursor:pointer}
+.lang,.primary{background:var(--yellow);color:#10150f}
+.hero{text-align:center;padding:42px 18px 55px;background:radial-gradient(circle at 50% 0,#174c2d,#080d0b 70%)}
+.hero-logo{width:min(390px,78vw);max-height:390px;object-fit:contain;filter:drop-shadow(0 12px 28px #0009)}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.1;margin:14px 0 8px}.hero p,.desc{color:var(--muted);max-width:680px;margin:0 auto 22px}
+.outline{border:1px solid var(--lime);color:#d4ffb2;margin-left:7px}.pills{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-top:20px}.pill{background:#12251a;border:1px solid #386b46;border-radius:20px;padding:5px 13px;font-weight:bold}
+section{padding:52px 18px}.wrap{max-width:1000px;margin:auto}.heading{text-align:center;font-size:30px;margin:0 0 8px}.desc{text-align:center}
+.cards,.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#14221a,#0e1511);border:1px solid #294b34;border-radius:18px;padding:22px}.card h3{color:#d8ffb8}.card p{color:var(--muted)}.ico{font-size:30px}
+.pricing{background:#101b14}.plan{background:#f7faf7;color:#101710;border-radius:18px;padding:22px;text-align:center;border-top:5px solid var(--green)}.plan h3{margin:0}.price{font-size:36px;font-weight:900;color:#147a36}.plan p{color:#4b5a4e}.plan .btn{background:#147a36;color:white}
+.download{text-align:center}.contact{text-align:center;background:linear-gradient(120deg,#12391f,#0b1710)}.contact p{color:#d3e5d7}.wa{background:#20c565;color:#06200f}.small{font-size:13px;color:#9eafa3}
+footer{text-align:center;padding:24px;background:#050806;color:#9aaca0;font-size:13px}.float-wa{position:fixed;right:14px;bottom:16px;background:#20c565;color:#06200f;padding:12px 17px;border-radius:30px;text-decoration:none;font-weight:900;z-index:8;box-shadow:0 7px 20px #0008}
+@media(max-width:700px){nav a{display:none}.cards,.plans{grid-template-columns:1fr}.hero-logo{max-height:330px}.heading{font-size:26px}}
+</style></head><body>
+<header class="top"><div class="nav"><div class="brand"><img src="logo.png" alt="ABC Clicker logo"><div>ABC <span>CLICKER</span></div></div>
+<nav><a href="#features" data-en="Features" data-te="ఫీచర్లు">Features</a><a href="#plans" data-en="Plans" data-te="ప్లాన్లు">Plans</a><a href="#download" data-en="Download" data-te="డౌన్‌లోడ్">Download</a><a href="#contact" data-en="Contact" data-te="సంప్రదించండి">Contact</a></nav><button class="lang" id="langBtn">తెలుగు</button></div></header>
 <main>
-<section class="hero"><div class="hero-inner"><div>
-<div class="eyebrow" data-en="AUTO BHARAT CLICKER" data-te="ఆటో భారత్ క్లికర్">AUTO BHARAT CLICKER</div>
-<h1 data-en="Drive smarter.<br>Earn better." data-te="తెలివిగా డ్రైవ్ చేయండి.<br>మరింత సంపాదించండి.">Drive smarter.<br>Earn better.</h1>
-<p data-en="ABC Clicker is designed to make your ride workflow simpler. Explore the app, choose a plan and get started." data-te="మీ రైడ్ పనిని సులభతరం చేయడానికి ABC Clicker రూపొందించబడింది. యాప్‌ను చూడండి, ప్లాన్ ఎంచుకుని ప్రారంభించండి.">ABC Clicker is designed to make your ride workflow simpler. Explore the app, choose a plan and get started.</p>
-<span class="tag">Rapido</span><span class="tag">Ola</span><span class="tag">Uber</span><br>
-<a class="btn primary" href="#download" data-en="Download App" data-te="యాప్ డౌన్‌లోడ్">Download App</a>
-<a class="btn secondary" href="#plans" data-en="View Plans" data-te="ప్లాన్లు చూడండి">View Plans</a>
-</div><div class="auto-art" aria-label="Auto rickshaw illustration">🛺</div></div></section>
-<section id="features"><div class="wrap"><h2 class="section-title" data-en="Made for drivers" data-te="డ్రైవర్ల కోసం రూపొందించబడింది">Made for drivers</h2><p class="sub" data-en="A clean, simple companion for your everyday driving workflow." data-te="మీ రోజువారీ డ్రైవింగ్ పనుల కోసం సులభమైన సహాయక యాప్.">A clean, simple companion for your everyday driving workflow.</p>
-<div class="features">
-<div class="feature"><div class="ico">⚙️</div><h3 data-en="Easy controls" data-te="సులభమైన కంట్రోల్స్">Easy controls</h3><p data-en="Simple controls designed for convenient use." data-te="సౌకర్యవంతమైన వినియోగం కోసం సులభమైన నియంత్రణలు.">Simple controls designed for convenient use.</p></div>
-<div class="feature"><div class="ico">🎯</div><h3 data-en="Ride preferences" data-te="రైడ్ ప్రాధాన్యతలు">Ride preferences</h3><p data-en="Set preferences to support your ride workflow." data-te="మీ రైడ్ పనికి అనుగుణంగా ప్రాధాన్యతలను సెట్ చేసుకోండి.">Set preferences to support your ride workflow.</p></div>
-<div class="feature"><div class="ico">📱</div><h3 data-en="Android friendly" data-te="ఆండ్రాయిడ్‌కు అనుకూలం">Android friendly</h3><p data-en="Access the app from your Android phone." data-te="మీ ఆండ్రాయిడ్ ఫోన్‌లో యాప్‌ను ఉపయోగించండి.">Access the app from your Android phone.</p></div>
-</div></div></section>
-<section class="pricing" id="plans"><div class="wrap"><h2 class="section-title" data-en="Choose your plan" data-te="మీ ప్లాన్ ఎంచుకోండి">Choose your plan</h2><p class="sub" data-en="Affordable subscription options." data-te="తక్కువ ధరలో సబ్‌స్క్రిప్షన్ ప్లాన్లు.">Affordable subscription options.</p>
-<div class="plans">
-<div class="plan"><h3 data-en="1 Day" data-te="1 రోజు">1 Day</h3><strong>₹7</strong><p data-en="1-day access" data-te="1 రోజు యాక్సెస్">1-day access</p><a class="btn" href="#download" data-en="Get Started" data-te="ప్రారంభించండి">Get Started</a></div>
-<div class="plan"><h3 data-en="15 Days" data-te="15 రోజులు">15 Days</h3><strong>₹100</strong><p data-en="15-day access" data-te="15 రోజుల యాక్సెస్">15-day access</p><a class="btn" href="#download" data-en="Get Started" data-te="ప్రారంభించండి">Get Started</a></div>
-<div class="plan"><h3 data-en="30 Days" data-te="30 రోజులు">30 Days</h3><strong>₹150</strong><p data-en="30-day access" data-te="30 రోజుల యాక్సెస్">30-day access</p><a class="btn" href="#download" data-en="Get Started" data-te="ప్రారంభించండి">Get Started</a></div>
-</div><div class="notice"><strong data-en="Subscription & payment" data-te="సబ్‌స్క్రిప్షన్ మరియు చెల్లింపు">Subscription & payment</strong><br><span data-en="Contact the ABC Clicker administrator for the current UPI payment instructions and activation. Do not pay to an unverified account." data-te="ప్రస్తుత UPI చెల్లింపు వివరాలు మరియు యాక్టివేషన్ కోసం ABC Clicker అడ్మిన్‌ను సంప్రదించండి. ధృవీకరించని ఖాతాకు డబ్బు పంపవద్దు.">Contact the ABC Clicker administrator for the current UPI payment instructions and activation. Do not pay to an unverified account.</span></div>
-</div></section>
-<section class="download" id="download"><div class="wrap"><h2 class="section-title" data-en="Get ABC Clicker" data-te="ABC Clicker పొందండి">Get ABC Clicker</h2><p class="sub" data-en="Download the Android app from the official Google Drive link." data-te="అధికారిక Google Drive లింక్ ద్వారా ఆండ్రాయిడ్ యాప్‌ను డౌన్‌లోడ్ చేసుకోండి.">Download the Android app from the official Google Drive link.</p>
-<a class="btn primary" href="https://drive.google.com/file/d/16SC04cs-9qwC5wRwPJbtghWUeeXvcAT7/view?usp=drivesdk" target="_blank" rel="noopener" data-en="Download APK" data-te="APK డౌన్‌లోడ్">Download APK</a>
-<p style="font-size:13px;color:#d8e8dd;margin-top:18px" data-en="Install only if you trust the source. Android may ask you to allow installation from your browser or file manager." data-te="మీకు మూలం నమ్మకంగా ఉంటేనే ఇన్‌స్టాల్ చేయండి. బ్రౌజర్ లేదా ఫైల్ మేనేజర్ ద్వారా ఇన్‌స్టాల్ చేయడానికి Android అనుమతి అడగవచ్చు.">Install only if you trust the source. Android may ask you to allow installation from your browser or file manager.</p>
-</div></section>
-</main>
-<footer>© <span id="year"></span> ABC Clicker – Auto Bharat Clicker. <span data-en="Drive More • Earn More • Happy Driving" data-te="ఎక్కువ రైడ్స్ • ఎక్కువ ఆదాయం • సంతోషంగా డ్రైవ్ చేయండి">Drive More • Earn More • Happy Driving</span></footer>
-<script>
-let language='en';
-const langBtn=document.getElementById('langBtn');
-langBtn.addEventListener('click',()=>{
- language=language==='en'?'te':'en';
- document.documentElement.lang=language;
- document.querySelectorAll('[data-en]').forEach(el=>{el.innerHTML=el.dataset[language]});
- langBtn.textContent=language==='en'?'తెలుగు':'English';
-});
-document.getElementById('year').textContent=new Date().getFullYear();
-</script>
+<section class="hero"><img class="hero-logo" src="logo.png" alt="ABC Clicker Auto Bharat Clicker logo">
+<h1><span class="accent">ABC CLICKER</span><br><span data-en="AUTO BHARAT CLICKER" data-te="ఆటో భారత్ క్లికర్">AUTO BHARAT CLICKER</span></h1>
+<p data-en="Your ride companion for Rapido and Ola. Explore ABC Clicker and get started today." data-te="Rapido మరియు Ola కోసం మీ రైడ్ సహాయక యాప్. ABC Clicker ను చూడండి, ఈరోజే ప్రారంభించండి.">Your ride companion for Rapido and Ola. Explore ABC Clicker and get started today.</p>
+<a class="btn primary" href="#download" data-en="Download APK" data-te="APK డౌన్‌లోడ్">Download APK</a><a class="btn outline" href="#plans" data-en="View Plans" data-te="ప్లాన్లు చూడండి">View Plans</a>
+<div class="pills"><span class="pill">Rapido</span><span class="pill">Ola</span><span class="pill">Drive More • Earn More</span></div></section>
+<section id="features"><div class="wrap"><h2 class="heading" data-en="Built for everyday drivers" data-te="రోజువారీ డ్రైవర్ల కోసం">Built for everyday drivers</h2><p class="desc" data-en="A simple Android companion with convenient ride workflow tools." data-te="రైడ్ పనులను సులభతరం చేసే Android సహాయక యాప్.">A simple Android companion with convenient ride workflow tools.</p>
+<div class="cards"><div class="card"><div class="ico">⚡</div><h3 data-en="Quick controls" data-te="త్వరిత నియంత్రణలు">Quick controls</h3><p data-en="Convenient controls designed for a smoother workflow." data-te="సులభమైన వినియోగం కోసం రూపొందించిన నియంత్రణలు.">Convenient controls designed for a smoother workflow.</p></div>
+<div class="card"><div class="ico">🎯</div><h3 data-en="Ride preferences" data-te="రైడ్ ప్రాధాన్యతలు">Ride preferences</h3><p data-en="Use available preferences to organise your ride workflow." data-te="మీ రైడ్ పనికి అనుగుణంగా ఎంపికలను ఉపయోగించండి.">Use available preferences to organise your ride workflow.</p></div>
+<div class="card"><div class="ico">📲</div><h3 data-en="Android app" data-te="ఆండ్రాయిడ్ యాప్">Android app</h3><p data-en="Download the app to your compatible Android phone." data-te="మీ Android ఫోన్‌కు యాప్‌ను డౌన్‌లోడ్ చేసుకోండి.">Download the app to your compatible Android phone.</p></div></div></div></section>
+<section class="pricing" id="plans"><div class="wrap"><h2 class="heading" data-en="Subscription plans" data-te="సబ్‌స్క్రిప్షన్ ప్లాన్లు">Subscription plans</h2><p class="desc" data-en="Choose an access plan that works for you." data-te="మీకు అనుకూలమైన ప్లాన్‌ను ఎంచుకోండి.">Choose an access plan that works for you.</p>
+<div class="plans"><div class="plan"><h3 data-en="1 Day" data-te="1 రోజు">1 Day</h3><div class="price">₹7</div><p data-en="1 day access" data-te="1 రోజు యాక్సెస్">1 day access</p><a class="btn" href="#contact">Contact to subscribe</a></div>
+<div class="plan"><h3 data-en="15 Days" data-te="15 రోజులు">15 Days</h3><div class="price">₹100</div><p data-en="15 days access" data-te="15 రోజుల యాక్సెస్">15 days access</p><a class="btn" href="#contact">Contact to subscribe</a></div>
+<div class="plan"><h3 data-en="30 Days" data-te="30 రోజులు">30 Days</h3><div class="price">₹150</div><p data-en="30 days access" data-te="30 రోజుల యాక్సెస్">30 days access</p><a class="btn" href="#contact">Contact to subscribe</a></div></div>
+<p class="desc small" data-en="Contact support for current payment instructions and activation. Never send money to an unverified account." data-te="చెల్లింపు వివరాలు మరియు యాక్టివేషన్ కోసం సపోర్ట్‌ను సంప్రదించండి. ధృవీకరించని ఖాతాకు డబ్బు పంపవద్దు.">Contact support for current payment instructions and activation. Never send money to an unverified account.</p></div></section>
+<section class="download" id="download"><div class="wrap"><h2 class="heading" data-en="Download ABC Clicker" data-te="ABC Clicker డౌన్‌లోడ్">Download ABC Clicker</h2><p class="desc" data-en="Get the Android APK from the official Google Drive link." data-te="అధికారిక Google Drive లింక్ ద్వారా Android APK పొందండి.">Get the Android APK from the official Google Drive link.</p>
+<a class="btn primary" href="https://drive.google.com/file/d/16SC04cs-9qwC5wRwPJbtghWUeeXvcAT7/view?usp=drivesdk" target="_blank" rel="noopener">Download APK from Google Drive</a><p class="small">Install only if you trust the source. Android may ask permission to install apps from your browser or file manager.</p></div></section>
+<section class="contact" id="contact"><div class="wrap"><h2 class="heading" data-en="Need help? Contact us" data-te="సహాయం కావాలా? మమ్మల్ని సంప్రదించండి">Need help? Contact us</h2><p data-en="ABC Clicker customer support on WhatsApp." data-te="ABC Clicker కస్టమర్ సపోర్ట్ కోసం WhatsApp లో సంప్రదించండి.">ABC Clicker customer support on WhatsApp.</p>
+<a class="btn wa" href="https://wa.me/919052767755?text=Hello%20ABC%20Clicker%20Support" target="_blank" rel="noopener">WhatsApp: +91 90527 67755</a></div></section></main>
+<footer>© <span id="year"></span> ABC Clicker – Auto Bharat Clicker. Drive More • Earn More • Happy Driving</footer>
+<a class="float-wa" href="https://wa.me/919052767755?text=Hello%20ABC%20Clicker%20Support" target="_blank" rel="noopener">WhatsApp Support</a>
+<script>let lang='en';document.getElementById('langBtn').addEventListener('click',()=>{lang=lang==='en'?'te':'en';document.documentElement.lang=lang;document.querySelectorAll('[data-en]').forEach(e=>e.innerHTML=e.dataset[lang]);document.getElementById('langBtn').textContent=lang==='en'?'తెలుగు':'English'});document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body></html>
